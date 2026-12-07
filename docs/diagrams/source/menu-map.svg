@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#203F52"/></marker><marker id="future" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#7B4C92"/></marker><marker id="return" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#247452"/></marker></defs>
+<rect width="1000" height="1000" fill="white"/>
+<rect x="335" y="15" width="330" height="65" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="500.0" y="56.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="500.0" dy="0">Start session</tspan></text>
+<rect x="335" y="125" width="330" height="70" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="500.0" y="168.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="500.0" dy="0">Main menu</tspan></text>
+<path d="M500 80 V125" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="30" y="280" width="255" height="85" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="157.5" y="318.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="157.5" dy="0">Balance</tspan></text>
+<text x="157.5" y="352.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="157.5" dy="0">2  |  END</tspan></text>
+<rect x="370" y="280" width="290" height="85" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="515.0" y="318.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="515.0" dy="0">Choose recipient</tspan></text>
+<text x="515.0" y="352.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="515.0" dy="0">1  |  Buy airtime</tspan></text>
+<rect x="745" y="280" width="225" height="85" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="857.5" y="318.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="857.5" dy="0">Help</tspan></text>
+<text x="857.5" y="352.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="857.5" dy="0">3  |  00 Main / 0 Exit</tspan></text>
+<path d="M400 195 V235 H157 V280" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M515 195 V280" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 195 V235 H857 V280" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="500" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203F52"><tspan x="500" dy="0">0 Exit returns Goodbye and END</tspan></text>
+<rect x="55" y="440" width="340" height="80" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="225.0" y="476.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="225.0" dy="0">Use caller number</tspan></text>
+<text x="225.0" y="510.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="225.0" dy="0">1  |  For myself</tspan></text>
+<rect x="580" y="440" width="365" height="80" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="762.5" y="476.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="762.5" dy="0">Enter recipient number</tspan></text>
+<text x="762.5" y="510.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="762.5" dy="0">2  |  For another number</tspan></text>
+<path d="M440 365 V400 H225 V440" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M590 365 V400 H762 V440" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="335" y="590" width="330" height="80" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="500.0" y="638.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="500.0" dy="0">Enter amount in XAF</tspan></text>
+<path d="M225 520 V555 H420 V590" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M762 520 V555 H580 V590" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="800" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="800" dy="0">Valid number</tspan></text>
+<rect x="335" y="730" width="330" height="80" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="500.0" y="766.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="500.0" dy="0">Confirmation</tspan></text>
+<text x="500.0" y="800.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="500.0" dy="0">Recipient and amount</tspan></text>
+<path d="M500 670 V730" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="655" y="710" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="655" dy="0">Valid amount</tspan></text>
+<rect x="20" y="885" width="290" height="80" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="165.0" y="921.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="165.0" dy="0">Purchase cancelled</tspan></text>
+<text x="165.0" y="955.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="165.0" dy="0">2  |  END</tspan></text>
+<rect x="365" y="885" width="290" height="80" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="510.0" y="921.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="510.0" dy="0">Receipt and balance</tspan></text>
+<text x="510.0" y="955.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="510.0" dy="0">1  |  Success / END</tspan></text>
+<rect x="710" y="885" width="270" height="80" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="845.0" y="921.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="845.0" dy="0">Insufficient funds</tspan></text>
+<text x="845.0" y="955.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="845.0" dy="0">1  |  Failure / END</tspan></text>
+<path d="M395 810 V850 H165 V885" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M500 810 V885" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 810 V850 H845 V885" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

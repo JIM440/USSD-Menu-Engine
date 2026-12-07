@@ -1,0 +1,13 @@
+{
+  "payload": {
+    "sessionId": "85624dad-4a79-4426-b6e5-9125ff17e999",
+    "phoneNumber": "+237671000003",
+    "serviceCode": "*123#",
+    "text": "1*1*100*1"
+  },
+  "accountId": "33333333-3333-4333-8333-333333333333",
+  "response": "END Simulated purchase successful\nRecipient: +237671000003\nAmount: 100 XAF\nRemaining balance: 9900 XAF\nReference: 12f3eae3-d1f3-43cb-86e1-8e1b05713fcc",
+  "balanceBefore": 10000,
+  "balanceAfter": 9900,
+  "verifiedAfterRestart": true
+}

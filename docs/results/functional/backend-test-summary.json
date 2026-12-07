@@ -1,0 +1,70 @@
+{
+  "name": "com.takem.ussd.PurchaseIntegrationTests",
+  "tests": "12",
+  "failures": "0",
+  "errors": "0",
+  "skipped": "0",
+  "time": "29.265",
+  "cases": [
+    {
+      "name": "cancelRacingConfirmationHasOneConsistentOutcome",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "4.213"
+    },
+    {
+      "name": "redisFailureAndLostResponseRecoverTheStoredOutcome",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.179"
+    },
+    {
+      "name": "navigationValidationIdentityAndExpiry",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.229"
+    },
+    {
+      "name": "purchaseIsPersistentAndDuplicateConfirmationIsIdentical",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.127"
+    },
+    {
+      "name": "dependencyFailureReturnsPredictable503AndRetryCanStart",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.778"
+    },
+    {
+      "name": "concurrentDuplicatesAndSeparateSessionsCannotOverdraw",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.501"
+    },
+    {
+      "name": "insufficientFundsIsPersistedAndCancellationDoesNotDeduct",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.179"
+    },
+    {
+      "name": "exceptionAfterDeductionRollsBackPurchaseAndSessionThenRetrySucceeds",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.155"
+    },
+    {
+      "name": "duplicateRequestsDoNotExtendExpiryAndHomeClearsPurchase",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "2.265"
+    },
+    {
+      "name": "httpAccountsPurchasesValidationAndCancellationContract",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "1.034"
+    },
+    {
+      "name": "completedRetentionAndExpiredInitialReplayCannotRestartSession",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.513"
+    },
+    {
+      "name": "explicitCancelIsIdempotentAndPreventsLaterConfirmation",
+      "classname": "com.takem.ussd.PurchaseIntegrationTests",
+      "time": "0.356"
+    }
+  ]
+}

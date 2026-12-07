@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="915" viewBox="0 0 1000 915">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#203F52"/></marker><marker id="future" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#7B4C92"/></marker><marker id="return" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#247452"/></marker></defs>
+<rect width="1000" height="915" fill="white"/>
+<circle cx="35" cy="55" r="17" fill="#203F52"/>
+<text x="35" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="white"><tspan x="35" dy="0">1</tspan></text>
+<text x="77" y="61" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203F52"><tspan x="77" dy="0">Customer</tspan><tspan x="77" dy="28.75">experience</tspan></text>
+<text x="345" y="61" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#203F52"><tspan x="345" dy="0">Next.js  |  React  |  TypeScript</tspan></text>
+<text x="345" y="129" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#516775"><tspan x="345" dy="0">Phone interface, caller selection and account visibility.</tspan></text>
+<path d="M77 157 H970" stroke="#D9E2E7" stroke-width="2"/>
+<circle cx="35" cy="202" r="17" fill="#203F52"/>
+<text x="35" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="white"><tspan x="35" dy="0">2</tspan></text>
+<text x="77" y="208" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203F52"><tspan x="77" dy="0">Service</tspan><tspan x="77" dy="28.75">engine</tspan></text>
+<text x="345" y="208" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#203F52"><tspan x="345" dy="0">Java  |  Spring Boot</tspan><tspan x="345" dy="31.25">Spring Data JPA  |  JDBC</tspan></text>
+<text x="345" y="276" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#516775"><tspan x="345" dy="0">Menus, validation and transactional purchase processing.</tspan></text>
+<path d="M77 304 H970" stroke="#D9E2E7" stroke-width="2"/>
+<circle cx="35" cy="349" r="17" fill="#203F52"/>
+<text x="35" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="white"><tspan x="35" dy="0">3</tspan></text>
+<text x="77" y="355" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203F52"><tspan x="77" dy="0">Data and</tspan><tspan x="77" dy="28.75">recovery</tspan></text>
+<text x="345" y="355" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#203F52"><tspan x="345" dy="0">PostgreSQL  |  Redis  |  Flyway</tspan><tspan x="345" dy="31.25">Spring Data Redis</tspan></text>
+<text x="345" y="423" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#516775"><tspan x="345" dy="0">Durable records, session mirrors and migrations.</tspan></text>
+<path d="M77 451 H970" stroke="#D9E2E7" stroke-width="2"/>
+<circle cx="35" cy="496" r="17" fill="#203F52"/>
+<text x="35" y="502" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="white"><tspan x="35" dy="0">4</tspan></text>
+<text x="77" y="502" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203F52"><tspan x="77" dy="0">Quality and</tspan><tspan x="77" dy="28.75">evidence</tspan></text>
+<text x="345" y="502" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#203F52"><tspan x="345" dy="0">JUnit  |  Mockito  |  Playwright</tspan><tspan x="345" dy="31.25">Chrome  |  k6</tspan></text>
+<text x="345" y="570" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#516775"><tspan x="345" dy="0">Functional, failure, browser and performance checks.</tspan></text>
+<path d="M77 598 H970" stroke="#D9E2E7" stroke-width="2"/>
+<circle cx="35" cy="643" r="17" fill="#203F52"/>
+<text x="35" y="649" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="white"><tspan x="35" dy="0">5</tspan></text>
+<text x="77" y="649" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203F52"><tspan x="77" dy="0">Build and</tspan><tspan x="77" dy="28.75">delivery</tspan></text>
+<text x="345" y="649" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#203F52"><tspan x="345" dy="0">Docker Compose  |  Maven  |  Node.js</tspan><tspan x="345" dy="31.25">npm  |  GitHub Actions</tspan></text>
+<text x="345" y="717" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#516775"><tspan x="345" dy="0">Repeatable environments, packaging and CI configuration.</tspan></text>
+<path d="M77 745 H970" stroke="#D9E2E7" stroke-width="2"/>
+<circle cx="35" cy="790" r="17" fill="#203F52"/>
+<text x="35" y="796" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="white"><tspan x="35" dy="0">6</tspan></text>
+<text x="77" y="796" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#203F52"><tspan x="77" dy="0">Operations</tspan></text>
+<text x="345" y="796" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#203F52"><tspan x="345" dy="0">Actuator  |  SLF4J</tspan><tspan x="345" dy="31.25">PowerShell  |  Python</tspan></text>
+<text x="345" y="864" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#516775"><tspan x="345" dy="0">Health checks, diagnostic logs and verification helpers.</tspan></text>
+</svg>

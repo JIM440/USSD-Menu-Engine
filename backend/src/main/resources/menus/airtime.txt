@@ -1,0 +1,4 @@
+Buy airtime
+1. For myself
+2. For another number
+00. Main menu

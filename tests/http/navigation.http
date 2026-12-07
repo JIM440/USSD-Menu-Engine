@@ -1,0 +1,32 @@
+@baseUrl = http://localhost:8080
+@sessionId = navigation-002
+
+### 1. Start session
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId={{sessionId}}&phoneNumber=%2B237671000000&serviceCode=%2A123%23&text=
+
+### 2. Buy airtime
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId={{sessionId}}&phoneNumber=%2B237671000000&serviceCode=%2A123%23&text=1
+
+### 3. For myself
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId={{sessionId}}&phoneNumber=%2B237671000000&serviceCode=%2A123%23&text=1*1
+
+### 4. Return to main menu
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId={{sessionId}}&phoneNumber=%2B237671000000&serviceCode=%2A123%23&text=1*1*00
+
+### 5. Help
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId={{sessionId}}&phoneNumber=%2B237671000000&serviceCode=%2A123%23&text=1*1*00*3

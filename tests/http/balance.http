@@ -1,0 +1,26 @@
+@baseUrl = http://localhost:8080
+@sessionId = balance-001
+
+### 1. Start Samuel's session
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId={{sessionId}}&phoneNumber=%2B237671000001&serviceCode=%2A123%23&text=
+
+### 2. Check Samuel's balance
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId={{sessionId}}&phoneNumber=%2B237671000001&serviceCode=%2A123%23&text=2
+
+### 3. Attempt to change caller within Samuel's session
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId={{sessionId}}&phoneNumber=%2B237671000002&serviceCode=%2A123%23&text=2
+
+### 4. Unknown caller
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId=unknown-caller-001&phoneNumber=%2B237679999999&serviceCode=%2A123%23&text=

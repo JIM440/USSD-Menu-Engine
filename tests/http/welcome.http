@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId=demo-session-001&phoneNumber=%2B237671000000&serviceCode=%2A123%23&text=

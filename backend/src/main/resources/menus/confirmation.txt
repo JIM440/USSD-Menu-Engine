@@ -1,0 +1,6 @@
+Confirm simulated purchase
+Recipient: %s
+Amount: %d XAF
+1. Confirm
+2. Cancel
+00. Main menu

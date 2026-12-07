@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: ${USSD_TEST_DB_URL:jdbc:postgresql://localhost:5434/ussd_test}
+  data:
+    redis:
+      database: 15
+ussd:
+  session:
+    ttl-seconds: 120

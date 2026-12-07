@@ -1,0 +1,2 @@
+Enter amount in XAF (100-50000):
+00. Main menu

@@ -1,0 +1,5 @@
+Telecom Services Help
+This is a simulated service.
+No real airtime is purchased.
+00. Main menu
+0. Exit

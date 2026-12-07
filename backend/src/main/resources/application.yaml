@@ -1,0 +1,42 @@
+spring:
+  application:
+    name: ussd
+
+  datasource:
+    url: ${USSD_DB_URL:jdbc:postgresql://localhost:5434/ussd}
+    username: ${USSD_DB_USER:ussd_admin}
+    password: ${USSD_DB_PASSWORD}
+    hikari:
+      connection-timeout: 3000
+      validation-timeout: 1000
+      data-source-properties:
+        options: "-c lock_timeout=5000 -c statement_timeout=8000"
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      connect-timeout: 2s
+      timeout: 2s
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+ussd:
+  session:
+    ttl-seconds: ${USSD_SESSION_TTL_SECONDS:120}
+    retention-seconds: ${USSD_SESSION_RETENTION_SECONDS:86400}

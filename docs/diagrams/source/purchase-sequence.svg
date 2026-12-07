@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="980" viewBox="0 0 1000 980">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#203F52"/></marker><marker id="future" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#7B4C92"/></marker><marker id="return" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#247452"/></marker></defs>
+<rect width="1000" height="980" fill="white"/>
+<rect x="20.0" y="20" width="210" height="95" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="125.0" y="63.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="125.0" dy="0">Browser via</tspan></text>
+<text x="125.0" y="97.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="125.0" dy="0">Next.js proxy</tspan></text>
+<path d="M125 115 V185 M125 235 V900" stroke="#B9C7D0" stroke-width="2" stroke-dasharray="7 7"/>
+<rect x="290.0" y="20" width="230" height="95" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="405.0" y="63.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="405.0" dy="0">Spring Boot</tspan></text>
+<text x="405.0" y="97.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="405.0" dy="0">Menu + purchase logic</tspan></text>
+<path d="M405 115 V185 M405 235 V900" stroke="#B9C7D0" stroke-width="2" stroke-dasharray="7 7"/>
+<rect x="550.0" y="20" width="210" height="95" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="655.0" y="63.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="655.0" dy="0">PostgreSQL</tspan></text>
+<text x="655.0" y="97.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="655.0" dy="0">Durable records</tspan></text>
+<path d="M655 115 V185 M655 235 V900" stroke="#B9C7D0" stroke-width="2" stroke-dasharray="7 7"/>
+<rect x="815.0" y="20" width="170" height="95" rx="12" fill="#EEF4F7" stroke="#203F52" stroke-width="2.5"/>
+<text x="900.0" y="63.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#203F52"><tspan x="900.0" dy="0">Redis</tspan></text>
+<text x="900.0" y="97.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#516775"><tspan x="900.0" dy="0">Session mirror</tspan></text>
+<path d="M900 115 V185 M900 235 V900" stroke="#B9C7D0" stroke-width="2" stroke-dasharray="7 7"/>
+<rect x="280" y="185" width="505" height="435" rx="14" fill="none" stroke="#C7D3DA" stroke-width="2"/>
+<text x="300" y="216" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#203F52"><tspan x="300" dy="0">One database transaction</tspan></text>
+<path d="M125 155 H405" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="265.0" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="265.0" dy="0">Confirm same session</tspan></text>
+<path d="M405 260 H655" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="530.0" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="530.0" dy="0">Lock session / read</tspan></text>
+<path d="M655 330 H405" fill="none" stroke="#247452" stroke-width="2.5" marker-end="url(#return)" stroke-dasharray="8 6"/>
+<text x="530.0" y="317" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#247452" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="530.0" dy="0">Step or saved outcome</tspan></text>
+<path d="M405 400 H655" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="530.0" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="530.0" dy="0">Lock caller account</tspan></text>
+<path d="M405 465 H655" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="530.0" y="452" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="530.0" dy="0">Deduct + save receipt</tspan></text>
+<path d="M405 530 H655" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="530.0" y="517" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="530.0" dy="0">Save completed state</tspan></text>
+<path d="M655 595 H405" fill="none" stroke="#247452" stroke-width="2.5" marker-end="url(#return)"/>
+<text x="530.0" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#247452" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="530.0" dy="0">COMMIT</tspan></text>
+<path d="M405 650 H655" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="530.0" y="637" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="530.0" dy="0">Re-lock / read latest</tspan></text>
+<path d="M405 725 H900" fill="none" stroke="#203F52" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="652.5" y="712" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203F52" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="652.5" dy="0">Write latest session mirror after commit</tspan></text>
+<path d="M900 790 H405" fill="none" stroke="#247452" stroke-width="2.5" marker-end="url(#return)" stroke-dasharray="8 6"/>
+<text x="652.5" y="777" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#247452" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="652.5" dy="0">Success or unavailable</tspan></text>
+<path d="M405 860 H125" fill="none" stroke="#247452" stroke-width="2.5" marker-end="url(#return)"/>
+<text x="265.0" y="847" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#247452" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><tspan x="265.0" dy="0">END with the stored receipt</tspan></text>
+<text x="500" y="935" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#203F52"><tspan x="500" dy="0">Retry: a completed checkpoint returns its existing outcome.</tspan><tspan x="500" dy="27.5">No second deduction; Redis failure does not erase the committed receipt.</tspan></text>
+</svg>

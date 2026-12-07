@@ -1,0 +1,22 @@
+@baseUrl = http://localhost:8080
+
+### Application health
+GET {{baseUrl}}/actuator/health
+
+### Start a USSD session
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId=demo-session-001&phoneNumber=%2B237671000000&serviceCode=%2A123%23&text=
+
+### Unsupported service code
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+sessionId=demo-session-002&phoneNumber=%2B237671000000&serviceCode=%2A999%23&text=
+
+### Missing session ID: should return HTTP 400
+POST {{baseUrl}}/api/ussd
+Content-Type: application/x-www-form-urlencoded
+
+phoneNumber=%2B237671000000&serviceCode=%2A123%23&text=
